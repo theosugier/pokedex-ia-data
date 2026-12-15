@@ -6,14 +6,14 @@ On peut voir la liste de tous les Pokémon, la fiche de chacun et chercher un Po
 
 ## Prérequis
 
-- Go installé (https://go.dev/dl/)
+- Go 1.27.1 ou plus récent (https://go.dev/dl/)
 - Une connexion internet
 
 ## Installation
 
 ```
-git clone https://github.com/theosugier/pokedex-go.git
-cd pokedex-go
+git clone https://github.com/theosugier/pokedex-ia-data.git
+cd pokedex-ia-data
 ```
 
 ## Lancement
